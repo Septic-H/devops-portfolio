@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
@@ -7,682 +7,265 @@
     <meta name="description"
         content="Huzaifa — DevOps and backend engineer building AI-powered web applications, backend systems, and automated deployment pipelines with Python, TypeScript, NestJS, FastAPI, Docker, AWS, Kubernetes, and CI/CD.">
     <title>Huzaifa | DevOps &amp; Backend Engineer</title>
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-    <link rel="apple-touch-icon" href="/favicon.svg">
-    <meta name="theme-color" content="#1d2021">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Huzaifa">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="./css/main.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" href="favicon.svg">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#1a1a19">
+    <link rel="stylesheet" href="css/main.css">
 </head>
 
 <body>
-    <!-- Skip to content -->
-    <a href="#content" class="skip-to-content">Skip to Content</a>
+    <a href="#content" class="skip-link">Skip to content</a>
 
-    <!-- Floating Sidebar Toggle -->
-    <button class="sidebar-toggle-btn" aria-label="Toggle sidebar" title="Toggle sidebar">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="toggle-icon">
-            <polyline points="15 18 9 12 15 6"></polyline>
-        </svg>
-    </button>
-
-    <div class="container">
-        <!-- Left Sidebar: Sticky Header -->
+    <div class="layout">
         <header class="sidebar">
-            <div class="sidebar-content">
-                <div class="header-info">
-                    <div class="header-top">
-                        <h1 class="header-name">
-                            <a href="/">Huzaifa</a>
-                        </h1>
-                        <button class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-                            <span class="hamburger-line"></span>
-                            <span class="hamburger-line"></span>
-                            <span class="hamburger-line"></span>
-                        </button>
-                    </div>
-                    <h2 class="header-title">DevOps &amp; Backend Engineer</h2>
-                    <p class="header-description">
-                        I turn "it works on my machine" into "it works in production."
-                    </p>
+            <div>
+                <h1 class="name">Huzaifa</h1>
+                <p class="role">DevOps &amp; backend engineer</p>
+                <p class="tagline">I turn “it works on my machine” into “it works in production.”</p>
+                <p class="availability">
+                    Open to full-time roles and freelance projects.
+                    <a href="#hire">Work with me</a>
+                </p>
 
-                    <!-- Navigation -->
-                    <nav class="nav-menu" aria-label="In-page navigation">
-                        <ul>
-                            <li>
-                                <a href="#about" class="nav-link active">
-                                    <span class="nav-indicator"></span>
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                        class="nav-icon hidden">
-                                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                                        <circle cx="12" cy="7" r="4"></circle>
-                                    </svg>
-                                    <span class="nav-text">About</span>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="#experience" class="nav-link">
-                                    <span class="nav-indicator"></span>
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                        class="nav-icon hidden">
-                                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
-                                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
-                                    </svg>
-                                    <span class="nav-text">Experience</span>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="#opensource" class="nav-link">
-                                    <span class="nav-indicator"></span>
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                        class="nav-icon hidden">
-                                        <line x1="6" y1="3" x2="6" y2="15"></line>
-                                        <circle cx="18" cy="6" r="3"></circle>
-                                        <circle cx="6" cy="18" r="3"></circle>
-                                        <path d="M18 9a9 9 0 0 1-9 9"></path>
-                                    </svg>
-                                    <span class="nav-text">Open Source</span>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="#projects" class="nav-link">
-                                    <span class="nav-indicator"></span>
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                        class="nav-icon hidden">
-                                        <polyline points="16 18 22 12 16 6"></polyline>
-                                        <polyline points="8 6 2 12 8 18"></polyline>
-                                    </svg>
-                                    <span class="nav-text">Projects</span>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="#leadership" class="nav-link">
-                                    <span class="nav-indicator"></span>
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                        class="nav-icon hidden">
-                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                                        <circle cx="9" cy="7" r="4"></circle>
-                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                                    </svg>
-                                    <span class="nav-text">Leadership</span>
-                                </a>
-                            </li>
-                        </ul>
-                    </nav>
-                </div>
+                <nav class="nav" aria-label="Sections">
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#opensource">Open source</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#leadership">Leadership</a></li>
+                        <li><a href="#hire">Work with me</a></li>
+                    </ul>
+                </nav>
+            </div>
 
-                <!-- Social Links -->
-                <ul class="social-links" aria-label="Social media">
-                    <li>
-                        <a href="https://github.com/septic-h" target="_blank" rel="noopener noreferrer"
-                            aria-label="GitHub" title="GitHub">
-                            <svg viewBox="0 0 24 24" fill="currentColor" class="social-icon">
-                                <path
-                                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
-                            </svg>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://linkedin.com/in/m-huzaifa-j" target="_blank" rel="noopener noreferrer"
-                            aria-label="LinkedIn" title="LinkedIn">
-                            <svg viewBox="0 0 24 24" fill="currentColor" class="social-icon">
-                                <path
-                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                            </svg>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://x.com/Huzaifa__J" target="_blank" rel="noopener noreferrer"
-                            aria-label="X (Twitter)" title="X">
-                            <svg viewBox="0 0 24 24" fill="currentColor" class="social-icon">
-                                <path
-                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-                            </svg>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="mailto:huzaifa1705@gmail.com" aria-label="Email" title="Email">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                class="social-icon">
-                                <rect x="2" y="4" width="20" height="16" rx="2" />
-                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                            </svg>
-                        </a>
-                    </li>
+            <div class="sidebar-foot">
+                <ul class="links" aria-label="Contact and profiles">
+                <li><a href="mailto:huzaifa1705@gmail.com">Email</a></li>
+                <li><a href="https://github.com/septic-h" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://linkedin.com/in/m-huzaifa-j" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="https://x.com/Huzaifa__J" target="_blank" rel="noopener noreferrer">X</a></li>
                 </ul>
             </div>
         </header>
 
-        <!-- Right Content Area -->
-        <main id="content" class="main-content">
-            <!-- About Section -->
-            <section id="about" class="section" aria-label="About me">
-                <div class="section-header-mobile" role="button" tabindex="0" aria-expanded="true">
-                    <h2 class="section-title-mobile">About</h2>
-                    <span class="collapse-indicator">−</span>
-                </div>
-                <div class="section-content">
-                    <!-- Terminal Window -->
-                    <div class="terminal-window">
-                        <div class="terminal-header">
-                            <span class="terminal-button close"></span>
-                            <span class="terminal-button minimize"></span>
-                            <span class="terminal-button maximize"></span>
-                            <span class="terminal-title">huzaifa@tech: ~/about</span>
-                        </div>
-                        <div class="terminal-body">
-                            <span class="terminal-prompt">$</span>
-                            <span id="typed-text"
-                                data-text="Software engineer with hands-on experience building AI-powered web applications, backend systems, and automated deployment pipelines. Skilled in Python, TypeScript, NestJS, FastAPI, and modern database technologies, with practical experience in Docker, AWS, Kubernetes, and CI/CD automation. Interested in developing scalable applications and reliable cloud infrastructure."></span>
-                            <span class="cursor"></span>
-                        </div>
+        <main id="content" class="content">
+        <section id="about" aria-labelledby="about-title">
+            <h2 id="about-title">About</h2>
+            <p>
+                Software engineer with hands-on experience building AI-powered web applications, backend systems, and
+                automated deployment pipelines. Skilled in Python, TypeScript, NestJS, FastAPI, and modern database
+                technologies, with practical experience in Docker, AWS, Kubernetes, and CI/CD automation. Interested in
+                developing scalable applications and reliable cloud infrastructure.
+            </p>
+            <p>
+                Currently contributing to <a href="#opensource">LocalStack and Lichess</a>, and building
+                <a href="#testmaker">TestMaker</a>, an AI exam-prep platform, as my final year project.
+            </p>
+            <p class="muted">BS Software Engineering, COMSATS University Islamabad, <span class="nums">2023–2027</span></p>
+        </section>
+
+        <section id="experience" aria-labelledby="experience-title">
+            <h2 id="experience-title">Experience</h2>
+            <ol class="entries">
+                <li>
+                    <div class="head">
+                        <h3>Junior Back-End Developer</h3>
+                        <span class="date">Apr–May 2025</span>
                     </div>
-
-                    <!-- Education -->
-                    <div class="education-card">
-                        <header class="experience-header">
-                            2023 — 2027
-                        </header>
-                        <div class="education-content">
-                            <h3 class="education-degree">
-                                Bachelor of Science in Software Engineering
-                            </h3>
-                            <p class="education-school">
-                                <span class="company-name">COMSATS University Islamabad</span>
-                            </p>
-                        </div>
+                    <p class="muted">Texinity Technologies (SMC-PVT) Ltd.</p>
+                    <p>
+                        Supported the maintenance of the NestJS and GraphQL codebase for Socials Board, writing
+                        efficient resolvers and ensuring data consistency with MongoDB. Collaborated with the frontend
+                        team to troubleshoot cross-stack bugs, fixing critical asset rendering issues in transactional
+                        emails and resolving API integration conflicts during the launch phase.
+                    </p>
+                    <p class="stack">NestJS, GraphQL, MongoDB, TypeScript, API integration</p>
+                </li>
+                <li>
+                    <div class="head">
+                        <h3>Back-End Development Intern</h3>
+                        <span class="date">Jan–Mar 2025</span>
                     </div>
-                </div>
-            </section>
+                    <p class="muted">Texinity Technologies (SMC-PVT) Ltd.</p>
+                    <p>
+                        Created 50+ black-box test cases using Selenium, covering all critical user authentication and
+                        payment workflows. Automated technical SEO best practices into the server-side rendering logic,
+                        improving the platform's Lighthouse SEO score by ~15 points.
+                    </p>
+                    <p class="stack">Selenium, test automation, SEO, server-side rendering</p>
+                </li>
+                <li>
+                    <div class="head">
+                        <h3>Freelance Software Engineer</h3>
+                        <span class="date">Feb–Dec 2024</span>
+                    </div>
+                    <p>
+                        Developed multiple Java-based projects using JavaFX. Analyzed datasets using data processing
+                        techniques in Python, including variance calculation, cosine similarity, and data consistency
+                        validation. Implemented a client-server network infrastructure using VMs, including Active
+                        Directory, DHCP, file sharing, and user/group management.
+                    </p>
+                    <p class="stack">JavaFX, Python, data analysis, network infrastructure</p>
+                </li>
+            </ol>
+        </section>
 
-            <!-- Experience Section -->
-            <section id="experience" class="section" aria-label="Work experience">
-                <div class="section-header-mobile" role="button" tabindex="0" aria-expanded="true">
-                    <h2 class="section-title-mobile">Experience</h2>
-                    <span class="collapse-indicator">−</span>
-                </div>
-                <div class="section-content">
-                    <ol class="experience-list">
-                        <li class="experience-item">
-                            <div class="experience-card">
-                                <header class="experience-header">
-                                    April — May 2025
-                                </header>
-                                <div class="experience-content">
-                                    <h3 class="experience-title">
-                                        <a href="#" class="experience-link">
-                                            <span class="link-overlay"></span>
-                                            <span>
-                                                Junior Back-End Developer ·
-                                                <span class="company-name">
-                                                    Texinity Technologies (SMC-PVT) LTD.
-                                                    <svg viewBox="0 0 20 20" fill="currentColor" class="link-arrow">
-                                                        <path fill-rule="evenodd"
-                                                            d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z"
-                                                            clip-rule="evenodd"></path>
-                                                    </svg>
-                                                </span>
-                                            </span>
-                                        </a>
-                                    </h3>
-                                    <p class="experience-description">
-                                        Supported the maintenance of the NestJS and GraphQL codebase for Socials
-                                        Board, writing efficient resolvers and ensuring data consistency with
-                                        MongoDB. Collaborated with the frontend team to troubleshoot cross-stack
-                                        bugs, fixing critical asset rendering issues in transactional emails and
-                                        resolving API integration conflicts during the launch phase.
-                                    </p>
-                                    <ul class="tech-stack">
-                                        <li><span class="tech-tag">NestJS</span></li>
-                                        <li><span class="tech-tag">GraphQL</span></li>
-                                        <li><span class="tech-tag">MongoDB</span></li>
-                                        <li><span class="tech-tag">TypeScript</span></li>
-                                        <li><span class="tech-tag">Resolvers</span></li>
-                                        <li><span class="tech-tag">API Integration</span></li>
-                                        <li><span class="tech-tag">Back-End Architecture</span></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </li>
+        <section id="opensource" aria-labelledby="opensource-title">
+            <h2 id="opensource-title">Open source</h2>
+            <ol class="entries">
+                <li>
+                    <div class="head">
+                        <h3><a href="https://github.com/localstack/localstack/pulls?q=is%3Apr+is%3Amerged+author%3ASeptic-H"
+                                target="_blank" rel="noopener noreferrer">LocalStack</a></h3>
+                        <span class="date">Jan 2026–now</span>
+                    </div>
+                    <p>
+                        Contributing to the core open-source platform that emulates AWS services for local cloud
+                        development. Fixed broken relative pathing in CONTRIBUTING.md, resolving 404 errors for internal
+                        documentation links.
+                    </p>
+                    <p class="stack">Docker, AWS, Python</p>
+                </li>
+                <li>
+                    <div class="head">
+                        <h3><a href="https://github.com/lichess-org/mobile/pulls?q=is%3Apr+is%3Amerged+author%3ASeptic-H"
+                                target="_blank" rel="noopener noreferrer">Lichess Mobile</a></h3>
+                        <span class="date">Jan 2026–now</span>
+                    </div>
+                    <p>
+                        Contributing to the official mobile application (Flutter/Dart) serving millions of active users.
+                        Implemented MergeSemantics on the welcome screen to fix TalkBack skipping text spans for visually
+                        impaired users.
+                    </p>
+                    <p class="stack">Flutter, Dart, accessibility</p>
+                </li>
+            </ol>
+        </section>
 
-                        <li class="experience-item">
-                            <div class="experience-card">
-                                <header class="experience-header">
-                                    Jan — Mar 2025
-                                </header>
-                                <div class="experience-content">
-                                    <h3 class="experience-title">
-                                        <a href="#" class="experience-link">
-                                            <span class="link-overlay"></span>
-                                            <span>
-                                                Back-End Development Intern ·
-                                                <span class="company-name">
-                                                    Texinity Technologies (SMC-PVT) LTD.
-                                                    <svg viewBox="0 0 20 20" fill="currentColor" class="link-arrow">
-                                                        <path fill-rule="evenodd"
-                                                            d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z"
-                                                            clip-rule="evenodd"></path>
-                                                    </svg>
-                                                </span>
-                                            </span>
-                                        </a>
-                                    </h3>
-                                    <p class="experience-description">
-                                        Created 50+ black-box test cases using Selenium, covering all critical user
-                                        authentication and payment workflows. Automated technical SEO best practices
-                                        into the server-side rendering logic, improving the platform's Lighthouse SEO
-                                        score by ~15 points.
-                                    </p>
-                                    <ul class="tech-stack">
-                                        <li><span class="tech-tag">Selenium</span></li>
-                                        <li><span class="tech-tag">SQA</span></li>
-                                        <li><span class="tech-tag">Test Automation</span></li>
-                                        <li><span class="tech-tag">SEO</span></li>
-                                        <li><span class="tech-tag">Server-Side Rendering</span></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </li>
+        <section id="projects" aria-labelledby="projects-title">
+            <h2 id="projects-title">Projects</h2>
+            <ul class="entries">
+                <li>
+                    <div class="head">
+                        <h3 id="testmaker">TestMaker</h3>
+                        <span class="date">Final year project</span>
+                    </div>
+                    <p>
+                        An AI exam-prep platform for 10 Cambridge IGCSE and A Level subjects, with a 20,604-part
+                        question bank built from 709 past papers. Hybrid search (pgvector plus full-text, merged by rank
+                        fusion) reaches <strong>95.3% precision@5</strong>, against 78.7% for keyword-only search. Three AI agents: a
+                        hint tutor that cut answer leaks <strong>from 22.5% to 12.5%</strong>, a question generator, and a grader with
+                        <strong>94.1% exact-mark agreement</strong> on held-out answers.
+                    </p>
+                    <p class="stack">FastAPI, React, TypeScript, PostgreSQL/pgvector, LangChain (LCEL), DeepSeek</p>
+                </li>
+                <li>
+                    <div class="head">
+                        <h3><a href="https://github.com/septic-h/devops-portfolio" target="_blank"
+                                rel="noopener noreferrer">DevOps Portfolio</a></h3>
+                        <span class="date">Infrastructure</span>
+                    </div>
+                    <p>
+                        Containerized microservices with Docker Compose behind an Nginx reverse proxy with SSL. A Travis
+                        CI pipeline builds images, runs backend tests, and deploys over SSH to a DigitalOcean server.
+                        Prometheus and Grafana for monitoring, reached through SSH tunneling. Server maintenance and
+                        security automated with Fail2Ban, UFW, Cron, and Logrotate.
+                    </p>
+                    <p class="stack">Docker Compose, Nginx, Travis CI, DigitalOcean, Prometheus, Grafana</p>
+                </li>
+                <li>
+                    <div class="head">
+                        <h3>Schedewl</h3>
+                        <span class="date">Cloud &amp; CI/CD</span>
+                    </div>
+                    <p>
+                        Scheduling platform with Google Calendar and Google Meet integration, deployed across 3
+                        environments (AWS server, AWS managed service, Kubernetes). An 8-stage pipeline runs on every
+                        push, tests the app with 15+ browser tests, and emails the results. Autoscales from 2 to 5
+                        instances when load passes 60%.
+                    </p>
+                    <p class="stack">AWS EC2, Elastic Beanstalk, Docker, Jenkins, Kubernetes, Selenium</p>
+                </li>
+                <li>
+                    <div class="head">
+                        <h3><a href="https://github.com/Septic-H/Personal-Finance-Tracker" target="_blank"
+                                rel="noopener noreferrer">Personal Finance Tracker</a></h3>
+                        <span class="date">Backend</span>
+                    </div>
+                    <p>
+                        User authentication, transaction tracking, and balance validation. GraphQL resolvers for
+                        real-time income/expense updates, with Mongoose ODM for schema modeling and validation.
+                    </p>
+                    <p class="stack">NestJS, GraphQL, MongoDB</p>
+                </li>
+                <li>
+                    <div class="head">
+                        <h3><a href="https://github.com/Septic-H/Linear-Regression-For-Predicting-House-Prices"
+                                target="_blank" rel="noopener noreferrer">House Price Prediction Model</a></h3>
+                        <span class="date">Machine learning</span>
+                    </div>
+                    <p>
+                        Trained a model on the UCI Real Estate Valuation Dataset to predict house prices using matrix
+                        operations on features like house age, MRT distance, and store count. Built a JavaFX GUI and
+                        used Python for data visualization.
+                    </p>
+                    <p class="stack">Python, JavaFX, linear regression</p>
+                </li>
+            </ul>
+        </section>
 
-                        <li class="experience-item">
-                            <div class="experience-card">
-                                <header class="experience-header">
-                                    Feb — Dec 2024
-                                </header>
-                                <div class="experience-content">
-                                    <h3 class="experience-title">
-                                        <a href="#" class="experience-link">
-                                            <span class="link-overlay"></span>
-                                            <span>
-                                                Freelance Software Engineer ·
-                                                <span class="company-name">
-                                                    Freelance
-                                                    <svg viewBox="0 0 20 20" fill="currentColor" class="link-arrow">
-                                                        <path fill-rule="evenodd"
-                                                            d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z"
-                                                            clip-rule="evenodd"></path>
-                                                    </svg>
-                                                </span>
-                                            </span>
-                                        </a>
-                                    </h3>
-                                    <p class="experience-description">
-                                        Developed multiple Java-based projects using JavaFX. Analyzed datasets using
-                                        data processing techniques in Python, including variance calculation, cosine
-                                        similarity, and data consistency validation. Implemented a client-server network
-                                        infrastructure using VMs, including Active Directory, DHCP, file sharing, and
-                                        user/group management.
-                                    </p>
-                                    <ul class="tech-stack">
-                                        <li><span class="tech-tag">JavaFX</span></li>
-                                        <li><span class="tech-tag">Python</span></li>
-                                        <li><span class="tech-tag">Data Analysis</span></li>
-                                        <li><span class="tech-tag">Data Processing</span></li>
-                                        <li><span class="tech-tag">Client-Server Architecture</span></li>
-                                        <li><span class="tech-tag">Network Infrastructure</span></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </li>
-                    </ol>
-                </div>
-            </section>
+        <section id="leadership" aria-labelledby="leadership-title">
+            <h2 id="leadership-title">Leadership</h2>
+            <ol class="entries">
+                <li>
+                    <div class="head">
+                        <h3>Industrial Coordinator</h3>
+                        <span class="date">Sep 2023–now</span>
+                    </div>
+                    <p class="muted">Industrial Liaison Cell Computer Science, COMSATS University Islamabad</p>
+                    <p>
+                        Advanced through five leadership tiers over two years: Content Co-Lead, Content Lead,
+                        Co-Managing Director, Student Body Co-Lead, and currently Industrial Coordinator. Managing
+                        career expos, recruitment drives, and skill development sessions while mentoring a community of
+                        300+ Computer Science students.
+                    </p>
+                </li>
+            </ol>
+        </section>
 
-            <!-- Open Source Section -->
-            <section id="opensource" class="section" aria-label="Open source contributions">
-                <div class="section-header-mobile" role="button" tabindex="0" aria-expanded="true">
-                    <h2 class="section-title-mobile">Open Source</h2>
-                    <span class="collapse-indicator">−</span>
-                </div>
-                <div class="section-content">
-                    <ol class="experience-list">
-                        <li class="experience-item">
-                            <div class="experience-card">
-                                <header class="experience-header">
-                                    Jan 2026 — Present
-                                </header>
-                                <div class="experience-content">
-                                    <h3 class="experience-title">
-                                        <a href="https://github.com/localstack/localstack/pulls?q=is%3Apr+is%3Amerged+author%3ASeptic-H"
-                                            target="_blank" rel="noopener noreferrer" class="experience-link">
-                                            <span class="link-overlay"></span>
-                                            <span>
-                                                Open Source Contributor ·
-                                                <span class="company-name">
-                                                    <img src="assets/localstack.svg" alt="LocalStack"
-                                                        class="company-logo">
-                                                    LocalStack
-                                                    <svg viewBox="0 0 20 20" fill="currentColor" class="link-arrow">
-                                                        <path fill-rule="evenodd"
-                                                            d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z"
-                                                            clip-rule="evenodd"></path>
-                                                    </svg>
-                                                </span>
-                                            </span>
-                                        </a>
-                                    </h3>
-                                    <p class="experience-description">
-                                        Contributing to the core open-source platform that emulates AWS services for
-                                        local cloud development. <br><br>
-                                        <strong>Documentation:</strong> Fixed broken relative pathing in
-                                        CONTRIBUTING.md, resolving 404 errors
-                                        for internal documentation links.
-                                    </p>
-                                    <ul class="tech-stack">
-                                        <li><span class="tech-tag">Docker</span></li>
-                                        <li><span class="tech-tag">AWS</span></li>
-                                        <li><span class="tech-tag">DevOps</span></li>
-                                        <li><span class="tech-tag">Cloud</span></li>
-                                        <li><span class="tech-tag">Python</span></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </li>
-
-                        <li class="experience-item">
-                            <div class="experience-card">
-                                <header class="experience-header">
-                                    Jan 2026 — Present
-                                </header>
-                                <div class="experience-content">
-                                    <h3 class="experience-title">
-                                        <a href="https://github.com/lichess-org/mobile/pulls?q=is%3Apr+is%3Amerged+author%3ASeptic-H"
-                                            target="_blank" rel="noopener noreferrer" class="experience-link">
-                                            <span class="link-overlay"></span>
-                                            <span>
-                                                Open Source Contributor ·
-                                                <span class="company-name">
-                                                    <img src="assets/lichess.svg" alt="Lichess" class="company-logo">
-                                                    Lichess Mobile
-                                                    <svg viewBox="0 0 20 20" fill="currentColor" class="link-arrow">
-                                                        <path fill-rule="evenodd"
-                                                            d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z"
-                                                            clip-rule="evenodd"></path>
-                                                    </svg>
-                                                </span>
-                                            </span>
-                                        </a>
-                                    </h3>
-                                    <p class="experience-description">
-                                        Contributing to the official mobile application (Flutter/Dart) serving millions
-                                        of active users. <br><br>
-                                        <strong>Accessibility:</strong> Implemented MergeSemantics on the welcome
-                                        screen to fix TalkBack
-                                        skipping text spans for visually impaired users.
-                                    </p>
-                                    <ul class="tech-stack">
-                                        <li><span class="tech-tag">Flutter</span></li>
-                                        <li><span class="tech-tag">Dart</span></li>
-                                        <li><span class="tech-tag">Mobile Development</span></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </li>
-                    </ol>
-                </div>
-            </section>
-
-            <!-- Projects Section -->
-            <section id="projects" class="section" aria-label="Selected projects">
-                <div class="section-header-mobile" role="button" tabindex="0" aria-expanded="true">
-                    <h2 class="section-title-mobile">Projects</h2>
-                    <span class="collapse-indicator">−</span>
-                </div>
-                <div class="section-content">
-                    <ul class="projects-list">
-                        <li class="project-item">
-                            <div class="project-card">
-                                <div class="project-content">
-                                    <h3 class="project-title">
-                                        <a href="https://github.com/septic-h/devops-portfolio" target="_blank"
-                                            rel="noopener noreferrer" class="project-link">
-                                            <span class="link-overlay"></span>
-                                            <span>
-                                                DevOps Portfolio
-                                                <svg viewBox="0 0 20 20" fill="currentColor" class="link-arrow">
-                                                    <path fill-rule="evenodd"
-                                                        d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z"
-                                                        clip-rule="evenodd"></path>
-                                                </svg>
-                                            </span>
-                                        </a>
-                                    </h3>
-                                    <p class="project-description">
-                                        Designed and deployed a containerized microservices application using Docker
-                                        Compose, with an Nginx reverse proxy and SSL configuration. Implemented a
-                                        Travis CI pipeline to build Docker images, run backend tests, and automate
-                                        SSH-based deployments to a DigitalOcean server. Configured Prometheus and
-                                        Grafana for server monitoring, with secure dashboard access through SSH
-                                        tunneling. Automated server maintenance and security using Fail2Ban, UFW,
-                                        Cron, and Logrotate.
-                                    </p>
-                                    <ul class="tech-stack">
-                                        <li><span class="tech-tag">Microservices</span></li>
-                                        <li><span class="tech-tag">Docker Compose</span></li>
-                                        <li><span class="tech-tag">Nginx</span></li>
-                                        <li><span class="tech-tag">Travis CI</span></li>
-                                        <li><span class="tech-tag">DigitalOcean</span></li>
-                                        <li><span class="tech-tag">Grafana</span></li>
-                                        <li><span class="tech-tag">Prometheus</span></li>
-                                        <li><span class="tech-tag">Fail2Ban</span></li>
-                                        <li><span class="tech-tag">UFW</span></li>
-                                        <li><span class="tech-tag">Node.js</span></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </li>
-
-                        <li class="project-item">
-                            <div class="project-card">
-                                <div class="project-content">
-                                    <h3 class="project-title">
-                                        <a target="_blank" rel="noopener noreferrer" class="project-link">
-                                            <span class="link-overlay"></span>
-                                            <span>
-                                                TestMaker
-                                                <svg viewBox="0 0 20 20" fill="currentColor" class="link-arrow">
-                                                    <path fill-rule="evenodd"
-                                                        d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z"
-                                                        clip-rule="evenodd"></path>
-                                                </svg>
-                                            </span>
-                                        </a>
-                                    </h3>
-                                    <p class="project-description">
-                                        Built an AI exam-prep platform for 5 Cambridge IGCSE STEM subjects, ingesting
-                                        282 past papers into a 4,622-question bank tagged to 1,320 syllabus
-                                        objectives. <br><br>
-                                        Built hybrid search (pgvector plus Postgres full-text, merged by reciprocal
-                                        rank fusion) that reached 95.3% precision@5 versus 78.7% for keyword-only
-                                        search on a 30-query benchmark. <br><br>
-                                        Designed 3 AI agents: a hint tutor (87.5% of 60 hints gave nothing away, with
-                                        a prompt-injection guard), a question generator (88.5% of requests served from
-                                        the bank in 0.49 s median), and a grader (98.9% exact-mark agreement on 87
-                                        test answers built from official mark schemes).
-                                    </p>
-                                    <ul class="tech-stack">
-                                        <li><span class="tech-tag">FastAPI</span></li>
-                                        <li><span class="tech-tag">React</span></li>
-                                        <li><span class="tech-tag">TypeScript</span></li>
-                                        <li><span class="tech-tag">PostgreSQL</span></li>
-                                        <li><span class="tech-tag">pgvector</span></li>
-                                        <li><span class="tech-tag">LangChain (LCEL)</span></li>
-                                        <li><span class="tech-tag">DeepSeek</span></li>
-                                        <li><span class="tech-tag">Final Year Project</span></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </li>
-
-                        <li class="project-item">
-                            <div class="project-card">
-                                <div class="project-content">
-                                    <h3 class="project-title">
-                                        <a target="_blank" rel="noopener noreferrer" class="project-link">
-                                            <span class="link-overlay"></span>
-                                            <span>
-                                                Schedewl
-                                                <svg viewBox="0 0 20 20" fill="currentColor" class="link-arrow">
-                                                    <path fill-rule="evenodd"
-                                                        d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z"
-                                                        clip-rule="evenodd"></path>
-                                                </svg>
-                                            </span>
-                                        </a>
-                                    </h3>
-                                    <p class="project-description">
-                                        Scheduling platform with Google Calendar and Google Meet integration, deployed
-                                        across 3 environments (AWS server, AWS managed service, Kubernetes). Built an
-                                        8-stage automated pipeline that runs on every code push, tests the app with
-                                        15+ browser tests, and emails the results. Configured autoscaling from 2 to 5
-                                        instances when load passes 60%.
-                                    </p>
-                                    <ul class="tech-stack">
-                                        <li><span class="tech-tag">AWS EC2</span></li>
-                                        <li><span class="tech-tag">Elastic Beanstalk</span></li>
-                                        <li><span class="tech-tag">Docker</span></li>
-                                        <li><span class="tech-tag">Jenkins</span></li>
-                                        <li><span class="tech-tag">Kubernetes</span></li>
-                                        <li><span class="tech-tag">Selenium</span></li>
-                                        <li><span class="tech-tag">Nginx</span></li>
-                                        <li><span class="tech-tag">CI/CD</span></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </li>
-
-                        <li class="project-item">
-                            <div class="project-card">
-                                <div class="project-content">
-                                    <h3 class="project-title">
-                                        <a href="https://github.com/Septic-H/Personal-Finance-Tracker"
-                                            class="project-link">
-                                            <span class="link-overlay"></span>
-                                            <span>
-                                                Personal Finance Tracker
-                                                <svg viewBox="0 0 20 20" fill="currentColor" class="link-arrow">
-                                                    <path fill-rule="evenodd"
-                                                        d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z"
-                                                        clip-rule="evenodd"></path>
-                                                </svg>
-                                            </span>
-                                        </a>
-                                    </h3>
-                                    <p class="project-description">
-                                        Implemented user authentication, transaction tracking, and balance validation.
-                                        Designed GraphQL resolvers for real-time income/expense updates and used
-                                        Mongoose ODM for schema modeling and validation.
-                                    </p>
-                                    <ul class="tech-stack">
-                                        <li><span class="tech-tag">NestJS</span></li>
-                                        <li><span class="tech-tag">GraphQL</span></li>
-                                        <li><span class="tech-tag">MongoDB</span></li>
-                                        <li><span class="tech-tag">Mongoose ODM</span></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </li>
-
-                        <li class="project-item">
-                            <div class="project-card">
-                                <div class="project-content">
-                                    <h3 class="project-title">
-                                        <a href="https://github.com/Septic-H/Linear-Regression-For-Predicting-House-Prices"
-                                            class="project-link">
-                                            <span class="link-overlay"></span>
-                                            <span>
-                                                House Price Prediction Model
-                                                <svg viewBox="0 0 20 20" fill="currentColor" class="link-arrow">
-                                                    <path fill-rule="evenodd"
-                                                        d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z"
-                                                        clip-rule="evenodd"></path>
-                                                </svg>
-                                            </span>
-                                        </a>
-                                    </h3>
-                                    <p class="project-description">
-                                        Trained a ML model on the UCI Real Estate Valuation Dataset to predict house
-                                        prices using matrix operations on features like house age, MRT distance, and
-                                        store count. Built a JavaFX GUI and used Python for data visualization.
-                                    </p>
-                                    <ul class="tech-stack">
-                                        <li><span class="tech-tag">Machine Learning</span></li>
-                                        <li><span class="tech-tag">Python</span></li>
-                                        <li><span class="tech-tag">JavaFX</span></li>
-                                        <li><span class="tech-tag">Linear Regression</span></li>
-                                        <li><span class="tech-tag">Data Visualization</span></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </li>
-
-                    </ul>
-                </div>
-            </section>
-
-            <!-- Leadership Section -->
-            <section id="leadership" class="section" aria-label="Leadership Experience">
-                <div class="section-header-mobile" role="button" tabindex="0" aria-expanded="true">
-                    <h2 class="section-title-mobile">Leadership</h2>
-                    <span class="collapse-indicator">−</span>
-                </div>
-                <div class="section-content">
-                    <ol class="experience-list">
-                        <li class="experience-item">
-                            <div class="experience-card">
-                                <header class="experience-header">
-                                    Sep 2023 — Present
-                                </header>
-                                <div class="experience-content">
-                                    <h3 class="experience-title">
-                                        <a href="#leadership" class="experience-link">
-                                            <span class="link-overlay"></span>
-                                            <span>
-                                                Industrial Coordinator ·
-                                                <span class="company-name">
-                                                    Industrial Liaison Cell Computer Science, COMSATS University
-                                                    Islamabad
-                                                    <svg viewBox="0 0 20 20" fill="currentColor" class="link-arrow">
-                                                        <path fill-rule="evenodd"
-                                                            d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z"
-                                                            clip-rule="evenodd"></path>
-                                                    </svg>
-                                                </span>
-                                            </span>
-                                        </a>
-                                    </h3>
-                                    <p class="experience-description">
-                                        Advanced through five distinct leadership tiers over two years: Content Co-Lead,
-                                        Content Lead,
-                                        Co-Managing Director, Student Body Co-Lead, and currently Industrial
-                                        Coordinator, bridging
-                                        academia and industry by managing career expos, recruitment drives, and skill
-                                        development
-                                        sessions while mentoring a community of 300+ Computer Science students.
-                                    </p>
-                                    <ul class="tech-stack">
-                                        <li><span class="tech-tag">Leadership</span></li>
-                                        <li><span class="tech-tag">Team Management</span></li>
-                                        <li><span class="tech-tag">Event Planning</span></li>
-                                        <li><span class="tech-tag">SOP Implementation</span></li>
-                                        <li><span class="tech-tag">Public Speaking</span></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </li>
-                    </ol>
-                </div>
-            </section>
+        <section id="hire" aria-labelledby="hire-title">
+            <h2 id="hire-title">Work with me</h2>
+            <p class="hire-lede">
+                I’m looking for full-time DevOps or backend roles, and I take on paid projects. If you need software
+                shipped and kept running, this is the kind of work I do:
+            </p>
+            <ul class="offer">
+                <li>
+                    <h3>CI/CD pipelines</h3>
+                    <p>Automated build, test and deploy on every push, with Jenkins, GitHub Actions or Travis CI.</p>
+                </li>
+                <li>
+                    <h3>Cloud deployment</h3>
+                    <p>Getting your app onto AWS or a VPS with Docker or Kubernetes, behind Nginx with SSL, and set up to scale.</p>
+                </li>
+                <li>
+                    <h3>Backend APIs</h3>
+                    <p>REST and GraphQL services in NestJS or FastAPI, on PostgreSQL or MongoDB.</p>
+                </li>
+                <li>
+                    <h3>Monitoring and hardening</h3>
+                    <p>Prometheus and Grafana dashboards, Fail2Ban, firewall rules and automated server maintenance.</p>
+                </li>
+            </ul>
+            <p class="hire-cta">
+                Tell me what you’re building and when you need it:
+                <a href="mailto:huzaifa1705@gmail.com?subject=Project%20or%20role%20enquiry">huzaifa1705@gmail.com</a>.
+                You can also reach me on
+                <a href="https://linkedin.com/in/m-huzaifa-j" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+            </p>
+        </section>
         </main>
     </div>
 
